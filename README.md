@@ -3,7 +3,7 @@
 A MERN Stack web application for sharing and managing student notes.
 
 ## Features
-- Add student notes
+- Add student notes5
 - View all notes
 - Update existing notes
 - Delete notes
