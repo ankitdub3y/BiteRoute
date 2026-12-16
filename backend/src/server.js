@@ -2,14 +2,25 @@ import express from "express";
 import dotenv from "dotenv";
 import cors from "cors";
 import connectDB from "./config/db.js";
+import restaurantRoutes from "./routes/restaurantRoutes.js";
+import menuRoutes from "./routes/menuRoutes.js";
+import authRoutes from "./routes/authRoutes.js";
+import orderRoutes from "./routes/orderRoutes.js";
+
 
 dotenv.config();
 
 const app = express();
 
 // Middleware
+
 app.use(cors());
 app.use(express.json());
+
+app.use("/api/restaurants", restaurantRoutes);
+app.use("/api/menu", menuRoutes);
+app.use("/api/auth", authRoutes);
+app.use("/api/orders", orderRoutes);
 
 // Test Route
 app.get("/", (req, res) => {
